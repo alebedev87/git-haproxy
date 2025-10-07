@@ -33,6 +33,7 @@
 #include <haproxy/task.h>
 #include <haproxy/thread-t.h>
 #include <haproxy/time.h>
+#include <haproxy/tools.h>
 
 
 __decl_thread(extern HA_SPINLOCK_T idle_conn_srv_lock);
