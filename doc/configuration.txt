@@ -20142,6 +20142,17 @@ fc_err_str : string
   | 41 | "SOCKS4 Proxy deny the request"                                           |
   | 42 | "SOCKS4 Proxy handshake aborted by server"                                |
   | 43 | "SSL fatal error"                                                         |
+  | 44 | "ECONNREFUSED returned by OS"                                             |
+  | 45 | "ECONNRESET returned by OS"                                               |
+  | 46 | "ENETUNREACH returned by OS"                                              |
+  | 47 | "ENOMEM returned by OS"                                                   |
+  | 48 | "EBADF returned by OS"                                                    |
+  | 49 | "EFAULT returned by OS"                                                   |
+  | 50 | "EINVAL returned by OS"                                                   |
+  | 51 | "ENCONN returned by OS"                                                   |
+  | 52 | "ENSOCK returned by OS"                                                   |
+  | 53 | "ENOBUFS returned by OS"                                                  |
+  | 54 | "EPIPE returned by OS"                                                    |
   +----+---------------------------------------------------------------------------+
 
 fc_fackets : integer
